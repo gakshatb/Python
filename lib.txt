@@ -1,0 +1,24 @@
+Django, Beautifulsoup4, Jupyter, Keras, Matplotlib, Nltk, PyQt5, Sphinx, PyGObject, lxml, Flask-PynamoDB, Flask-Injector
+Flask-HTTPAuth, Flask-APScheduler, Flask-JSON, Flask-OpenID, Flask-Principal, Flask-Talisman, Flask-Tweepy, Scikit-learn
+Scrapy, Seaborn, Sqlalchemy, Panda, PyGlet, Tweepy, Behave, Plotly, Pillow, wxPython, scikit-image, dataclasses, Blinker
+Gensim, Pyyaml, Pytz, Openai, Flask, Docutils, Pexpect, Paramiko, PyMongo, Opencv-python, Pandasql, Pyinstaller, moviepy
+Flask-Testing, Flask-Session, Flask-Compress, Flask-Marshmallow, Flask-RESTful-swagger, Flask-Cache, Flask-Assets, Vispy
+dask, Dash, plotly-express, pyarrow, mlxtend, astropy, pydotplus, pandasgui, Flask-Login, Flask-Mail, Flask-JWT-Extended
+Geopandas, Tensorflow-addons, PyQtWebEngine, PyOpenGL, Pydub, Moviepy, Keras-rl, Cryptography, mxnet, Tk, Pyspark, Sanic
+Flask-Session-Captcha, Flask-Dropzone, Flask-S3, Flask-MQTT, Flask-Misaka, svgwrite, pyCairo, Twisted, PyTorch, CubicWeb
+Textblob, Pytorch-lightning, BioPython, XlsxWriter, wxPython, Pyautogui, Flask-MonitoringDashboard, Flask-ZODB, Werkzeug
+Flask-Admin, Flask-Bcrypt, Flask-RESTx, Flask-SQLAlchemy, Flask-CORS, Flask-Migrate, Flask-Script, NetworkX, Flask-MySQL
+Flask-Babel, Flask-Excel, Flask-GraphQL, Flask-Images, Flask-DebugToolbar, Flask-Redis, Flask-Dance, Flask-SeaSurf, H5py
+Flask-JWT, Django-REST-framework, Bottle, CherryPy, Quart, Bokeh, Pyramid, Nameko, Pyaudio, FastAPI, CairoSVG, PyQtGraph
+Flask-Dynamo, Flask-Flatpages, Flask-Blogging, Flask-Limiter, Flask-Paginate, Flask-Paranoid, Flask-Restless, Flask-UUID
+Flask-Uploads, Flask-BabelEx, pandas-profiling, flasgger, SQLAlchemy-Searchable, Flask-HTMLmin, Flask-Avatars, Flask-WTF
+Flask-And-Redis, Flask-Webpack, Flask-Registry, PyTest, Flask-SocketIO, flake8, pyquery, pyjwt, PyTelegramBotAPI, ArcGIS
+ReportLab, stable-baselines3, transformers, torchtext, catboost, lightgbm, pydicom, asyncpg, Bokeh, jikanpy, pyanimelist
+Tweepy, Pyserial, Pydot, Xgboost, Numba, Holoviews, Folium, Robot, SymPy, psutil, Mayavi, Pyodbc, Celery, IMDbPY, Jinja2
+Flask-RQ, Flask-Talisman, Flask-WKHTMLtoPDF, Flask-Parcel, Flask-Task, Flask-GoogleMaps, Tornado, Flask-RESTful, Cocos2d
+pyproj, pysmb, xlrd, xlwt, librosa, pycairo, fuzzywuzzy, Numpy, aiohttp, imbalanced-learn, selenium, pytesseract, Polars
+Api, chain, blockchain, One-piece, speechrecognition, Splinter, Pytest, pyzmq, torch, Theano, pyMAL, Arcade, python-docx
+opencv-contrib-python, pytest-cov, python-Levenshtein, Gym, gTTS, Pandas, Pygame, Clear, Statsmodels, Scapy, Scipy, Web3
+Tensorflow, Requests, Mahotas, Cython, VPython, Falcon, Bokeh, SimpleITK, Praw, Pyqrcode, Pypng, pypdf, pywin32, pyttsx3
+Argparse, Pymovie, Theano, PyTMX, Certifi, Charset-normalizer, Click, Colorama, Comtypes, idna, itsdangerous, MarkupSafe
+Urllib3, Shutil, psycopg2, brython, Pyodide, Pi, Virtualenv

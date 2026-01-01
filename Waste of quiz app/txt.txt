@@ -1,0 +1,118 @@
+.subj_btn {
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    max-width: 6rem;
+    max-height: 3rem;
+    background-color:rgb(231, 250, 209);
+    color: #000;
+    border-radius: 8px;
+    border: none;
+}
+
+<tr v-for="attempt in filteredAndSortedAttempts" :key="attempt.timestamp"
+    @click="fetch_user(attempt.user_id)"
+    style="cursor: pointer;">
+
+Primary: #4153AF;Secondary: #AFC9BC, #FAC748, #F9E9EC;
+
+<tr>
+    <th @click="sortBy('timestamp')" class="sortable">
+        Date/Time
+        <i class="fas" :class="getSortIcon('timestamp')"></i>
+    </th>
+    <th @click="sortBy('quiz_title')" class="sortable">
+        Quiz Title
+        <i class="fas" :class="getSortIcon('quiz_title')"></i>
+    </th>
+    <th @click="sortBy('score')" class="sortable">
+        Score
+        <i class="fas" :class="getSortIcon('score')"></i>
+    </th>
+    <th>Performance</th>
+</tr>
+
+<div class="user-analytics-container">
+
+
+
+
+                        <!-- Questions Section (Only visible when editing) 
+                        
+                            
+
+
+                            <div v-if="questions.length" class="questions-list">
+                                <div v-for="(question, index) in questions" :key="question.id" class="question-card mb-3 p-3 border rounded">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <h7 class="question-text">{{ index + 1 }}. {{ question.question_statement }}</h7>
+                                        <div class="question-actions">
+                                            <button style="
+                                                display: inline-block;
+                                                text-align: center;
+                                                padding: 0.2rem 0.5rem;
+                                                font-size: 0.8rem;
+                                                background-color: rgba(143, 83, 79, 0.27);
+                                                border-radius: 5rem;
+                                                border: 1px solid transparent;
+                                                margin: 0.2rem;
+                                                color: rgb(63, 55, 55);
+                                                cursor: pointer;
+                                                transition: all 0.3sease;
+
+                                                hover: background-color: rgba(143, 83, 79, 0.67);
+                                                "
+                                                
+                                                @click="editQuestion(question)">
+                                                <i class="fas fa-edit"></i>
+                                            </button>
+                                            <button style="
+                                                display: inline-block;
+                                                text-align: center;
+                                                padding: 0.2rem 0.5rem;
+                                                font-size: 0.8rem;
+                                                background-color: rgba(143, 83, 79, 0.27);
+                                                border-radius: 5rem;
+                                                border: 1px solid transparent;
+                                                margin: 0.2rem;
+                                                color: rgb(63, 55, 55);
+                                                cursor: pointer;
+                                                transition: all 0.3sease;
+
+                                                hover: background-color: rgba(143, 83, 79, 0.67);
+                                                "
+                                                    @click="deleteQuestion(question.id)">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="options-list">
+                                        <div :class="['option']">
+                                            A. {{ question.options[0] }}
+                                        </div>
+                                        <div :class="['option']">
+                                            B. {{ question.options[1] }}
+                                        </div>
+                                        <div :class="['option']">
+                                            C. {{ question.options[2] }}
+                                        </div>
+                                        <div :class="['option']">
+                                            D. {{ question.options[3] }}
+                                        </div>
+                                    </div>
+                                    <div class="correct-option"> 
+                                        Correct Option: {{ question.correct_option }}
+                                    </div>
+                                </div>
+                            </div>
+                            <div v-else class="text-center text-muted">
+                                No questions added to this quiz yet.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
